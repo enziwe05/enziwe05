@@ -8,7 +8,7 @@ Right now I'm working on MCP servers, search that understands meaning, and AI th
 
 - [SA Tender Finder](https://github.com/enziwe05/tender-mcp) - An MCP server that lets Claude find government tenders by what a business does, not just by keywords.
 - [Ask the Constitution](https://github.com/enziwe05/constitution-RAG) - Ask a question about the South African Constitution and get an answer with page numbers. [Try it live](https://constitution-rag.onrender.com)
-- [AI Accounting Agent](https://github.com/enziwe05/ai-accounting-agent) - A WhatsApp assistant for small businesses. Send a photo of a slip and it does the bookkeeping, with a person checking the final books.
+- [Incwadzi](https://github.com/enziwe05/ai-accounting-agent) - An AI bookkeeper for small businesses, on WhatsApp, on the web and in a phone app. Send a photo of a slip and it does the bookkeeping, with a person checking the final books.
 - [M26 Site Tracker](https://github.com/enziwe05/m26-web-app) - A web app for a telecoms maintenance company. Technicians log site visits with photo proof from their phones.
 
 ### Technologies
